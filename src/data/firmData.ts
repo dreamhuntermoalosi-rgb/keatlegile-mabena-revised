@@ -184,7 +184,7 @@ export const TRUST_PILLARS = [
 ];
 
 /**
- * Published & forthcoming books.
+ * Published books.
  * Only fields with provided values are populated — no metadata is invented.
  */
 export const BOOKS = [

@@ -647,7 +647,7 @@ export const Home: React.FC = () => {
                   BOOKS &amp; AUTHORSHIP
                 </h3>
                 <div className="space-y-2 text-xs text-[#1C1C1C]/75 leading-relaxed">
-                  <p><span className="font-semibold text-[#7e2e19]">What:</span> Breaking the Chains and my second publication, The Weight I Didn&rsquo;t Choose: Healing, Rising and Becoming, explore mental health, grief, healing, resilience and personal growth.</p>
+                  <p><span className="font-semibold text-[#7e2e19]">What:</span> Breaking the Chains and my second book, The Weight I Didn&rsquo;t Choose: Healing, Rising and Becoming, explore mental health, grief, healing, resilience and personal growth.</p>
                   <p><span className="font-semibold text-[#7e2e19]">Who:</span> Readers looking for honest reflections on mental health, grief, healing and self-discovery.</p>
                   <p><span className="font-semibold text-[#7e2e19]">Outcome:</span> Stories and reflections that help readers feel seen and find hope as they navigate their own journeys.</p>
                 </div>
