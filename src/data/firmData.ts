@@ -228,7 +228,7 @@ export const BOOKS = [
     badge: null as string | null,
     orderLabel: 'Grab Your Copy',
     orderUrl: 'https://order.keatlegilemabena.co.za/product/the-weight-i-did-not-choose-healing-rising-and-becoming/',
-    amazonUrl: null as string | null,
+    amazonUrl: 'https://www.amazon.com/dp/104922406X',
     featured: true,
     hideSubtitleOnCard: true
   }

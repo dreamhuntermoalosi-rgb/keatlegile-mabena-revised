@@ -166,6 +166,18 @@ const FeaturedBookCard: React.FC<{ book: typeof BOOKS[number] }> = ({ book }) =>
               </span>
             )}
           </div>
+
+          {/* Amazon button (if available) */}
+          {book.amazonUrl && (
+            <a
+              href={book.amazonUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full px-6 py-3 bg-[#131921] hover:bg-[#232F3E] text-white font-semibold text-xs uppercase tracking-widest rounded-sm transition-all inline-flex items-center justify-center gap-2 border border-[#FF9900]/40"
+            >
+              <span>Buy on Amazon</span>
+            </a>
+          )}
         </div>
       </div>
     </motion.div>
