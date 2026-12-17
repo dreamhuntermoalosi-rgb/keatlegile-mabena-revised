@@ -137,7 +137,7 @@ export const SERVICES: ServiceItem[] = [
     iconName: 'BookOpen',
     image: IMAGES.gavelBooks,
     keyAreas: [
-      'Published & Forthcoming Books',
+      'Published Books',
       'Articles & Reflections on Transformation',
       'Thought Leadership & Writing'
     ],
@@ -247,7 +247,7 @@ export const AT_A_GLANCE = [
   {
     icon: 'BookOpen',
     title: 'Self-Published, Best-Selling Author',
-    detail: 'Breaking the Chains · The Weight I Didn\u2019t Choose: Healing, Rising and Becoming \u2014 launching 21 November 2026'
+    detail: 'Breaking the Chains · The Weight I Didn\u2019t Choose: Healing, Rising and Becoming'
   },
   {
     icon: 'GraduationCap',

@@ -1,5 +1,5 @@
-# Matlala M&M Attorneys Inc. Robots.txt
+# Keatlegile Mabena Robots.txt
 User-agent: *
 Allow: /
 
-Sitemap: https://matlalamm.co.za/sitemap.xml
+Sitemap: https://keatlegilemabena.co.za/sitemap.xml
